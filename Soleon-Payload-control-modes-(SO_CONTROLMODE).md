@@ -1,0 +1,1 @@
+This lists the the control modes that can be activated in the soleon palod controller 
